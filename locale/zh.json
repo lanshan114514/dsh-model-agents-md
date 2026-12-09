@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "按模型加载 AGENTS.md",
+    "description": "根据当前会话的提供商和模型动态注入专属指令文件（默认仅在 DeepSeek 模型下加载 ~/.dsh/AGENTS.deepseek.md），非目标模型零注入。"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "dsh-model-agents-md",
+  "version": "1.0.0",
+  "description": "Load model-specific AGENTS.md instruction files dynamically based on the active provider and model.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "agents-md",
+    "system-prompt",
+    "model-specific"
+  ],
+  "license": "MIT",
+  "author": "lanshan114514",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lanshan114514/dsh-model-agents-md.git"
+  },
+  "homepage": "https://github.com/lanshan114514/dsh-model-agents-md#readme",
+  "bugs": {
+    "url": "https://github.com/lanshan114514/dsh-model-agents-md/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0",
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "pack:check": "npm pack --dry-run"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+- insert:
+    - id: model-agents-md
+      name: 'dsh-model-agents-md'
+      config:
+        rules:
+          - matchProvider:
+              - deepseek
+            matchModel:
+              - deepseek
+            excludeModel: []
+            file: AGENTS.deepseek.md

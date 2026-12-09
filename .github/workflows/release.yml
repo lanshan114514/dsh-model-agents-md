@@ -1,0 +1,31 @@
+name: release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test
+        run: node --test
+      - name: Pack
+        run: |
+          set -euo pipefail
+          npm pack
+          tarball="$(ls dsh-model-agents-md-*.tgz | head -n 1)"
+          mv "$tarball" dsh-model-agents-md.tgz
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dsh-model-agents-md.tgz
+          generate_release_notes: true

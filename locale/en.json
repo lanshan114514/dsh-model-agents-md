@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model-specific AGENTS.md",
+    "description": "Dynamically injects model-specific instruction files into the system prompt based on the active provider and model (defaults to loading ~/.dsh/AGENTS.deepseek.md for DeepSeek models only)."
+  }
+}
