@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## 1.0.1 - 2026-12-12
+
+- Support DeepSeek Harness 0.3.x by widening the `engines.dsh` range to `>=0.2.2-rc.5 <0.4.0`.
+- Verified against the DSH 0.3.0-alpha.1 source: `ctx.systemPrompt.section()` and `AssembleContext.modelSelection` remain available, and `ModelSelection` keeps its `provider`/`model` fields.
+
 ## 1.0.0 - 2026-12-09
 
 - Initial public release.

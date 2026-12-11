@@ -30,7 +30,7 @@ DeepSeek Harness 内置的 `@deepseek-ai/dsh-agent-instructions` 会将全局 `~
 
 ## 环境要求
 
-- DeepSeek Harness `>=0.2.2-rc.5 <0.3.0`
+- DeepSeek Harness `>=0.2.2-rc.5 <0.4.0`
 - Node.js `>=22`
 
 ## 安装方式

@@ -30,7 +30,7 @@ When working across multiple models (such as DeepSeek, Claude, Gemini, and GPT),
 
 ## Requirements
 
-- DeepSeek Harness `>=0.2.2-rc.5 <0.3.0`
+- DeepSeek Harness `>=0.2.2-rc.5 <0.4.0`
 - Node.js `>=22`
 
 ## Installation

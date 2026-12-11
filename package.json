@@ -1,6 +1,6 @@
 {
   "name": "dsh-model-agents-md",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Load model-specific AGENTS.md instruction files dynamically based on the active provider and model.",
   "type": "module",
   "main": "./index.js",
@@ -41,7 +41,7 @@
     "url": "https://github.com/lanshan114514/dsh-model-agents-md/issues"
   },
   "engines": {
-    "dsh": ">=0.2.2-rc.5 <0.3.0",
+    "dsh": ">=0.2.2-rc.5 <0.4.0",
     "node": ">=22"
   },
   "scripts": {
